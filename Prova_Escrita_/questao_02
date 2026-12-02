@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+#define TAM 4 
+stack[TAM];
+
+int top = -1 ;
+
+void push (){
+	int valor ;
+	printf("\n\n Valor inteiro a ser inserido :");
+	scanf("%i", &valor);   //--> Por que aqui o indereço de memoria colocamos %i
+	top++;
+	stack[top]=valor;
+	printf("Pushed : %d", valor )
+}
+
+void show(){
+	printf("Mostrando a stack");
+	for (i = 0 ; i < tam - 1 ; i ++){
+		printf("%d", stack[i]);
+		printf("Fim da amostragem da stack")
+	}
+}
+
+int main(){
+	push();
+	push();
+	push();
+}
