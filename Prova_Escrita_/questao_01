@@ -1,0 +1,24 @@
+#include <stdio.h>
+int mian(){
+	int qtd = 7 ;
+	int vet[qtd] = {12 ,21 ,23 ,34, 43,23,23} ;
+	int encontrou = -1 ;
+	int ValorPesquisa ;
+	int i ;
+	
+	printf("Valor que sera pesquisado :");
+	scanf("%d", &ValorPesquisa);
+	
+	for (int i = 0 ; i < size - 1 ; i++){
+		if (ValaorPesquisa == vet[i]){
+			encontrou = i ;
+			break;
+		}
+	}
+	if ( encontrou == -1 ){
+		printf("\nValor nao encontrado");
+	}else{
+		printf("O valor foi encontrado no indice %d. \n", encontrou);
+	}
+	
+}
