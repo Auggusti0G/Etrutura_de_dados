@@ -1,0 +1,57 @@
+#include <stdio.h>
+
+#define SIZE 10
+int pilha_teste[size];
+
+int inicio_top ;
+
+void inciando(){
+	inicio_top = -1;
+	printf("PrimeiraFuncao -- essa iniciara o programa");
+}
+
+int vazio(){
+	if (inicio_top == 0 || inicio_top == -1){
+		printf("A pilha esta completamente vazia");
+		return 1;
+	}else{
+		printf("A Pilha nao esta completamnete vazia ");
+	}
+}
+
+int cheio(){
+	if (inicio_top == size){
+		printf("A pilha esta completamente cheia");
+		return 1;
+	}else{
+		printf("A Pilha nao esta completamnete cheia ");
+	}
+}
+
+void pilha_coloca(){
+	int item ;
+	printf("");
+	scanf("%d",&pilha_teste[i]);
+	rear ++;
+	pilha_teste[inicio] = item ;
+}
+
+void funcao_mostrar(){
+	printf("\n\nMostrando tudo que esta na pilha");
+	for (int i = 0 ; i < inicio_top; i++){
+		printf("\n%d", pilha_teste[i]);
+	}
+	printf("\n\n Final do Programa show ")
+}
+
+int main(){
+	
+	inciando();
+	
+	pilha_coloca();
+	
+	cheio();
+	vazio();
+	
+	funcao_mostrar();   
+}
